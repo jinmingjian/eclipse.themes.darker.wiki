@@ -8,7 +8,7 @@
 * Finally, use that update site to install the plugin, like this(borrowed from Google plugin site^_^):
 1.    In Eclipse, choose Help > Install New Software...
 2.    In the "Work with" section, click the Add... button. The "Add Repository" dialog box appears.
-3.    Click Local and select the directory you unzipped, then click OK. Its path appears in the "Location" field. Leave the "Name" field empty. 
+3.    Click Local and select the directory - eclipse.themes.darker.site, then click OK. Its path appears in the "Location" field. Leave the "Name" field empty. 
 4.    Continue with step 2 of the GPE 4.2 installation instructions[1], as summarized here: 
     
     a. Select the software components you want. 
