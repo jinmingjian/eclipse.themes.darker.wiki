@@ -3,7 +3,7 @@
 ***
 **It is like this** :
 
-* open eclipse.themes.darker.site/site.xml in Eclipse (4.2+), then use the "build" button generate a local update site/repo(a directory you given). 
+* open eclipse.themes.darker.site/site.xml in Eclipse (4.2+), then use the "Build All" button generate a local update site/repo in the eclipse.themes.darker.site itself.
 
 * Finally, use that update site to install the plugin, like this(borrowed from Google plugin site^_^):
 1.    In Eclipse, choose Help > Install New Software...
