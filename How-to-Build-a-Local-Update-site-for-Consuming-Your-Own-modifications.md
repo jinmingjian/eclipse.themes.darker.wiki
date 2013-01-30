@@ -1,5 +1,7 @@
 The detailed local update site way is not hard. It may be needed if you want to tweak one or three colors by yourself.
 
+***
+
 # It is like this:
 
 * open eclipse.themes.darker.site/site.xml in Eclipse (4.2+), then use the "build" button generate a local update site/repo(a directory you given). 
