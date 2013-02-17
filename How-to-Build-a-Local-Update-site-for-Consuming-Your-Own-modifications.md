@@ -15,7 +15,9 @@ NOTE: you are want to use the remote update site, please type the url of update 
 *   Continue with step 2 of the GPE 4.2 installation instructions[1], as summarized here: 
 
 a. Select the software components you want. 
+
 b. Click Next to review the list of items to be installed, click Next again to read and accept the license agreements, then click Finish. Eclipse will then install any external dependencies if needed, and add the chosen components to the Eclipse installation. 
+
 c.  When asked,  Restart Eclipse.
 
 [1]  [GPE 4.2 step-by-step  installation instructions](https://developers.google.com/eclipse/docs/install-eclipse-4.2?selectcomponents)
