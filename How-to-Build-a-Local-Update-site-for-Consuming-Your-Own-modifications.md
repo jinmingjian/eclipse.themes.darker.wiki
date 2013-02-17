@@ -8,9 +8,9 @@
 
 *    In the "Work with" section, click the Add... button. The "Add Repository" dialog box appears.
 
-*    Click Local and select the directory - eclipse.themes.darker.site, then click OK. Its path appears in the "Location" field. Make the "Name" field everything you like(it is just a name!). 
+*    Click Local and select the directory - eclipse.themes.darker.site(it is that directory in your Eclipse workspace), then click OK. Its path appears in the "Location" field. Make the "Name" field everything you like(it is just a name!). Then click OK.
 
-NOTE: you are want to use the remote update site, please type the url of update site - "http://jinmingjian.github.com/updatesite/" in the "Location" field. Make the "Name" field everything you like(it is just a name!). 
+NOTE: you are want to use the remote update site, please type the url of update site - "http://jinmingjian.github.com/updatesite/"(Do not include "") in the "Location" field. Make the "Name" field everything you like(it is just a name!). Then click OK.
 
 *   Continue with step 2 of the GPE 4.2 installation instructions[1], as summarized here: 
 
